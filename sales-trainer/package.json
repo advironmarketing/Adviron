@@ -1,0 +1,16 @@
+{
+  "name": "sales-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local sales-training chatbot that roleplays a ruthless customer and reads its replies aloud.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0"
+  }
+}

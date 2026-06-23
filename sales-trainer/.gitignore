@@ -1,0 +1,10 @@
+# Secrets — never commit your real API key
+.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+*.log
